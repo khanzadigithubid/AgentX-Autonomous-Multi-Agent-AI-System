@@ -8,9 +8,8 @@ pydantic-settings==2.3.0
 # Database
 sqlalchemy==2.0.30
 alembic==1.13.1
+aiosqlite
 asyncpg==0.29.0
-psycopg2-binary==2.9.9
-pgvector==0.3.1
 
 # AI / LLM
 langchain==0.2.6
@@ -21,11 +20,10 @@ openai==1.35.3
 tiktoken==0.7.0
 
 # RAG / Embeddings
-faiss-cpu==1.8.0
+faiss-cpu>=1.12.0
 sentence-transformers==3.0.1
 pypdf==4.2.0
 python-docx==1.1.2
-unstructured==0.14.6
 
 # Web research
 tavily-python==0.3.3
@@ -39,6 +37,7 @@ websockets==12.0
 # Auth
 python-jose[cryptography]==3.3.0
 passlib[bcrypt]==1.7.4
+bcrypt==4.0.1
 python-multipart==0.0.9
 
 # Monitoring / Logging
@@ -52,11 +51,8 @@ redis==5.0.6
 # Testing
 pytest==8.2.2
 pytest-asyncio==0.23.7
-httpx==0.27.0
 
 # Utilities
 aiofiles==23.2.1
 python-slugify==8.0.4
-pandas==2.2.2
-numpy==1.26.4
-matplotlib==3.9.0
+numpy>=1.26.0
