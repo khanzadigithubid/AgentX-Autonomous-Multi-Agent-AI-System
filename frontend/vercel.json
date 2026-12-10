@@ -1,0 +1,12 @@
+{
+  "env": {
+    "NEXT_PUBLIC_API_URL": "https://agentx-autonomous-multi-agent-ai-system.onrender.com/api/v1",
+    "NEXT_PUBLIC_WS_URL": "wss://agentx-autonomous-multi-agent-ai-system.onrender.com"
+  },
+  "build": {
+    "env": {
+      "NEXT_PUBLIC_API_URL": "https://agentx-autonomous-multi-agent-ai-system.onrender.com/api/v1",
+      "NEXT_PUBLIC_WS_URL": "wss://agentx-autonomous-multi-agent-ai-system.onrender.com"
+    }
+  }
+}
