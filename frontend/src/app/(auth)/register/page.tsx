@@ -109,24 +109,24 @@ export default function RegisterPage() {
           >
             {/* Full Name */}
             <div>
-              <label className="block text-xs font-[600] text-[var(--text-secondary)] mb-1.5 uppercase tracking-wide">
+              <label htmlFor="reg-fullname" className="block text-xs font-[600] text-[var(--text-secondary)] mb-1.5 uppercase tracking-wide">
                 Full Name <span className="text-[var(--text-tertiary)] normal-case font-[400]">(optional)</span>
               </label>
               <div className="relative">
                 <RiUserLine size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-[var(--text-tertiary)]" />
-                <input type="text" value={fullName} onChange={(e) => setFullName(e.target.value)}
+                <input id="reg-fullname" name="full_name" type="text" value={fullName} onChange={(e) => setFullName(e.target.value)}
                   placeholder="Your full name" className="input-field pl-10" autoComplete="name" />
               </div>
             </div>
 
             {/* Username */}
             <div>
-              <label className="block text-xs font-[600] text-[var(--text-secondary)] mb-1.5 uppercase tracking-wide">
+              <label htmlFor="reg-username" className="block text-xs font-[600] text-[var(--text-secondary)] mb-1.5 uppercase tracking-wide">
                 Username <span className="text-red-500">*</span>
               </label>
               <div className="relative">
                 <RiUserLine size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-[var(--text-tertiary)]" />
-                <input type="text" value={username} onChange={(e) => setUsername(e.target.value)}
+                <input id="reg-username" name="username" type="text" value={username} onChange={(e) => setUsername(e.target.value)}
                   placeholder="e.g. bisma_ai" required className="input-field pl-10" autoComplete="username" />
               </div>
               {username.length > 0 && (
@@ -138,24 +138,25 @@ export default function RegisterPage() {
 
             {/* Email */}
             <div>
-              <label className="block text-xs font-[600] text-[var(--text-secondary)] mb-1.5 uppercase tracking-wide">
+              <label htmlFor="reg-email" className="block text-xs font-[600] text-[var(--text-secondary)] mb-1.5 uppercase tracking-wide">
                 Email <span className="text-red-500">*</span>
               </label>
               <div className="relative">
                 <RiMailLine size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-[var(--text-tertiary)]" />
-                <input type="email" value={email} onChange={(e) => setEmail(e.target.value)}
+                <input id="reg-email" name="email" type="email" value={email} onChange={(e) => setEmail(e.target.value)}
                   placeholder="you@example.com" required className="input-field pl-10" autoComplete="email" />
               </div>
             </div>
 
             {/* Password */}
             <div>
-              <label className="block text-xs font-[600] text-[var(--text-secondary)] mb-1.5 uppercase tracking-wide">
+              <label htmlFor="reg-password" className="block text-xs font-[600] text-[var(--text-secondary)] mb-1.5 uppercase tracking-wide">
                 Password <span className="text-red-500">*</span>
               </label>
               <div className="relative">
                 <RiLockLine size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-[var(--text-tertiary)]" />
                 <input
+                  id="reg-password" name="password"
                   type={showPw ? "text" : "password"} value={password}
                   onChange={(e) => setPassword(e.target.value)}
                   placeholder="Min 8 chars, 1 uppercase, 1 number"

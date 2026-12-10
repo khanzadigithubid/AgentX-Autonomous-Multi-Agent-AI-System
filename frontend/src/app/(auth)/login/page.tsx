@@ -110,7 +110,7 @@ export default function LoginPage() {
           >
             {/* Email */}
             <div>
-              <label className="block text-xs font-[600] text-[var(--text-secondary)] mb-1.5 uppercase tracking-wide">
+              <label htmlFor="login-email" className="block text-xs font-[600] text-[var(--text-secondary)] mb-1.5 uppercase tracking-wide">
                 Email address
               </label>
               <div className="relative">
@@ -129,7 +129,7 @@ export default function LoginPage() {
 
             {/* Password */}
             <div>
-              <label className="block text-xs font-[600] text-[var(--text-secondary)] mb-1.5 uppercase tracking-wide">
+              <label htmlFor="login-password" className="block text-xs font-[600] text-[var(--text-secondary)] mb-1.5 uppercase tracking-wide">
                 Password
               </label>
               <div className="relative">
