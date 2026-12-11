@@ -7,7 +7,7 @@ const BASE_URL = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000/api/v
 
 export const api = axios.create({
   baseURL: BASE_URL,
-  timeout: 60_000,
+  timeout: 120_000, // 2 minutes — Render free tier needs time to wake up
 });
 
 // ── Helper: turn any FastAPI error shape into a plain string ─────────────────

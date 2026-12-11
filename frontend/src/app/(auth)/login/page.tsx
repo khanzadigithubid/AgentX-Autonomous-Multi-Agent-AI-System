@@ -160,10 +160,15 @@ export default function LoginPage() {
               className="btn-primary w-full py-3 text-sm sm:text-base mt-2"
             >
               {isPending
-                ? <><RiLoader4Line size={16} className="animate-spin" /> Signing in…</>
+                ? <><RiLoader4Line size={16} className="animate-spin" /> Connecting to server…</>
                 : "Sign in"
               }
             </button>
+            {isPending && (
+              <p className="text-xs text-center text-[var(--text-tertiary)] mt-2">
+                Server is waking up, please wait up to 60 seconds…
+              </p>
+            )}
           </form>
 
           <div className="mt-6 text-center">
