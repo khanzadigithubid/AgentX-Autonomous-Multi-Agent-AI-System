@@ -37,7 +37,7 @@ class LLMClient:
         self,
         messages: list[dict],
         temperature: float = 0.3,
-        max_tokens: int = 4096,
+        max_tokens: int = 1024,
         json_mode: bool = False,
     ) -> dict:
         """Return dict with keys: content, tokens_used, model, latency_ms."""
@@ -78,7 +78,7 @@ class LLMClient:
         self,
         messages: list[dict],
         temperature: float = 0.3,
-        max_tokens: int = 4096,
+        max_tokens: int = 1024,
     ) -> AsyncGenerator[str, None]:
         """Yield content chunks for streaming responses."""
         stream = await self._client.chat.completions.create(
