@@ -6,6 +6,11 @@ export const metadata: Metadata = {
   title: "AgentX – Autonomous Multi-Agent AI System",
   description: "A production-grade multi-agent AI platform for autonomous task execution",
   keywords: ["AI", "Multi-Agent", "LangGraph", "Autonomous AI", "AgentX"],
+  icons: {
+    icon: "/favicon.svg",
+    shortcut: "/favicon.svg",
+    apple: "/favicon.svg",
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
