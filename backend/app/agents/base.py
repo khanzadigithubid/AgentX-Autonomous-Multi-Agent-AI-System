@@ -71,7 +71,7 @@ class BaseAgent(ABC):
 
     agent_type: str = "base"
     default_temperature: float = 0.3
-    default_max_tokens: int = 4096
+    default_max_tokens: int = 800
 
     def __init__(self, model: Optional[str] = None):
         self.model = model or settings.DEFAULT_MODEL

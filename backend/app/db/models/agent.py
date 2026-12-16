@@ -33,7 +33,7 @@ class AgentConfig(Base):
     description: Mapped[str] = mapped_column(Text, nullable=True)
     model: Mapped[str] = mapped_column(String(100), nullable=False)
     temperature: Mapped[float] = mapped_column(Float, default=0.3)
-    max_tokens: Mapped[int] = mapped_column(Integer, default=4096)
+    max_tokens: Mapped[int] = mapped_column(Integer, default=800)
     system_prompt: Mapped[str] = mapped_column(Text, nullable=True)
     enabled_tools: Mapped[list] = mapped_column(JSON, default=list)
     is_active: Mapped[bool] = mapped_column(Boolean, default=True)
