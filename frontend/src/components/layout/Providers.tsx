@@ -3,7 +3,9 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { ThemeProvider } from "next-themes";
 import { Toaster } from "react-hot-toast";
-import { useState } from "react";
+import { useState, useEffect } from "react";
+
+const API_URL = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000/api/v1";
 
 export function Providers({ children }: { children: React.ReactNode }) {
   const [queryClient] = useState(
@@ -17,6 +19,17 @@ export function Providers({ children }: { children: React.ReactNode }) {
         },
       })
   );
+
+  // Keep Render backend alive — ping every 10 minutes
+  useEffect(() => {
+    const ping = () => {
+      fetch(`${API_URL.replace("/api/v1", "")}/health`)
+        .catch(() => {}); // silent fail
+    };
+    ping(); // ping on mount
+    const interval = setInterval(ping, 10 * 60 * 1000); // every 10 min
+    return () => clearInterval(interval);
+  }, []);
 
   return (
     <QueryClientProvider client={queryClient}>

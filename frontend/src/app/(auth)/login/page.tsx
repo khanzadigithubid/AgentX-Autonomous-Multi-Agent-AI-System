@@ -160,14 +160,19 @@ export default function LoginPage() {
               className="btn-primary w-full py-3 text-sm sm:text-base mt-2"
             >
               {isPending
-                ? <><RiLoader4Line size={16} className="animate-spin" /> Connecting to server…</>
+                ? <><RiLoader4Line size={16} className="animate-spin" /> Connecting…</>
                 : "Sign in"
               }
             </button>
             {isPending && (
-              <p className="text-xs text-center text-[var(--text-tertiary)] mt-2">
-                Server is waking up, please wait up to 60 seconds…
-              </p>
+              <div className="mt-3 p-3 rounded-xl bg-brand-50 dark:bg-brand-900/20 border border-brand-200 dark:border-brand-500/30">
+                <p className="text-xs text-center text-brand-700 dark:text-brand-300 font-[500]">
+                  ⚡ Server is starting up — this may take 30-60 seconds on first use
+                </p>
+                <div className="mt-2 h-1 bg-brand-100 dark:bg-brand-900/40 rounded-full overflow-hidden">
+                  <div className="h-full bg-brand-500 rounded-full animate-pulse" style={{ width: "60%" }} />
+                </div>
+              </div>
             )}
           </form>
 
