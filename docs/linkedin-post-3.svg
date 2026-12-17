@@ -1,0 +1,142 @@
+<svg width="1200" height="628" viewBox="0 0 1200 628" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1200" y2="628" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f0a2e"/>
+      <stop offset="100%" stop-color="#07071a"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgba(124,58,237,0.15)"/>
+      <stop offset="100%" stop-color="rgba(124,58,237,0.03)"/>
+    </linearGradient>
+    <pattern id="dots3" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.8" fill="rgba(139,92,246,0.12)"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="628" fill="url(#bg3)"/>
+  <rect width="1200" height="628" fill="url(#dots3)"/>
+
+  <!-- Accent line top -->
+  <rect x="0" y="0" width="1200" height="4" fill="url(#purpleBtn2)"/>
+
+  <!-- Header -->
+  <rect x="80" y="50" width="64" height="64" rx="18" fill="rgba(124,58,237,0.9)"/>
+  <text x="112" y="92" font-family="Arial Black, Arial" font-size="30" font-weight="900" fill="white" text-anchor="middle">A</text>
+  <text x="162" y="80" font-family="Arial Black, Arial" font-size="36" font-weight="900" fill="white">AgentX</text>
+  <text x="162" y="105" font-family="Arial" font-size="14" fill="rgba(255,255,255,0.45)" letter-spacing="2">TECH STACK BREAKDOWN</text>
+
+  <!-- Divider -->
+  <line x1="80" y1="130" x2="1120" y2="130" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+
+  <!-- Frontend Section -->
+  <text x="80" y="165" font-family="Arial Black, Arial" font-size="16" font-weight="bold" fill="rgba(167,139,250,1)" letter-spacing="1">FRONTEND</text>
+  <rect x="80" y="170" width="40" height="2" rx="1" fill="#7c3aed"/>
+
+  <!-- Frontend cards -->
+  <rect x="80" y="185" width="210" height="80" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <rect x="96" y="200" width="36" height="36" rx="8" fill="rgba(0,0,0,0.5)"/>
+  <text x="114" y="223" font-family="Arial" font-size="18" fill="white" text-anchor="middle">N</text>
+  <text x="145" y="215" font-family="Arial Black, Arial" font-size="13" font-weight="bold" fill="white">Next.js 14</text>
+  <text x="145" y="233" font-family="Arial" font-size="11" fill="rgba(255,255,255,0.4)">App Router</text>
+  <text x="145" y="250" font-family="Arial" font-size="10" fill="rgba(255,255,255,0.3)">React Framework</text>
+
+  <rect x="302" y="185" width="210" height="80" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <rect x="318" y="200" width="36" height="36" rx="8" fill="rgba(49,130,246,0.3)"/>
+  <text x="336" y="223" font-family="Arial" font-size="18" fill="white" text-anchor="middle">TS</text>
+  <text x="367" y="215" font-family="Arial Black, Arial" font-size="13" font-weight="bold" fill="white">TypeScript</text>
+  <text x="367" y="233" font-family="Arial" font-size="11" fill="rgba(255,255,255,0.4)">v5.5</text>
+  <text x="367" y="250" font-family="Arial" font-size="10" fill="rgba(255,255,255,0.3)">Type Safety</text>
+
+  <rect x="524" y="185" width="210" height="80" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <rect x="540" y="200" width="36" height="36" rx="8" fill="rgba(56,189,248,0.3)"/>
+  <text x="558" y="223" font-family="Arial" font-size="18" fill="white" text-anchor="middle">TW</text>
+  <text x="589" y="215" font-family="Arial Black, Arial" font-size="13" font-weight="bold" fill="white">Tailwind CSS</text>
+  <text x="589" y="233" font-family="Arial" font-size="11" fill="rgba(255,255,255,0.4)">v3.4</text>
+  <text x="589" y="250" font-family="Arial" font-size="10" fill="rgba(255,255,255,0.3)">Utility Styling</text>
+
+  <rect x="746" y="185" width="210" height="80" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <rect x="762" y="200" width="36" height="36" rx="8" fill="rgba(255,70,70,0.3)"/>
+  <text x="780" y="223" font-family="Arial" font-size="18" fill="white" text-anchor="middle">RQ</text>
+  <text x="811" y="215" font-family="Arial Black, Arial" font-size="13" font-weight="bold" fill="white">TanStack Query</text>
+  <text x="811" y="233" font-family="Arial" font-size="11" fill="rgba(255,255,255,0.4)">v5.45</text>
+  <text x="811" y="250" font-family="Arial" font-size="10" fill="rgba(255,255,255,0.3)">State Management</text>
+
+  <!-- Backend Section -->
+  <line x1="80" y1="290" x2="1120" y2="290" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+  <text x="80" y="320" font-family="Arial Black, Arial" font-size="16" font-weight="bold" fill="rgba(52,211,153,1)" letter-spacing="1">BACKEND</text>
+  <rect x="80" y="325" width="40" height="2" rx="1" fill="#10b981"/>
+
+  <rect x="80" y="340" width="210" height="80" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <rect x="96" y="355" width="36" height="36" rx="8" fill="rgba(0,150,136,0.3)"/>
+  <text x="114" y="378" font-family="Arial" font-size="18" fill="white" text-anchor="middle">FA</text>
+  <text x="145" y="370" font-family="Arial Black, Arial" font-size="13" font-weight="bold" fill="white">FastAPI</text>
+  <text x="145" y="388" font-family="Arial" font-size="11" fill="rgba(255,255,255,0.4)">v0.111</text>
+  <text x="145" y="405" font-family="Arial" font-size="10" fill="rgba(255,255,255,0.3)">Python API</text>
+
+  <rect x="302" y="340" width="210" height="80" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <rect x="318" y="355" width="36" height="36" rx="8" fill="rgba(124,58,237,0.4)"/>
+  <text x="336" y="378" font-family="Arial" font-size="18" fill="white" text-anchor="middle">LG</text>
+  <text x="367" y="370" font-family="Arial Black, Arial" font-size="13" font-weight="bold" fill="white">LangGraph</text>
+  <text x="367" y="388" font-family="Arial" font-size="11" fill="rgba(255,255,255,0.4)">v0.1.19</text>
+  <text x="367" y="405" font-family="Arial" font-size="10" fill="rgba(255,255,255,0.3)">Agent Orchestration</text>
+
+  <rect x="524" y="340" width="210" height="80" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <rect x="540" y="355" width="36" height="36" rx="8" fill="rgba(255,107,53,0.3)"/>
+  <text x="558" y="378" font-family="Arial" font-size="18" fill="white" text-anchor="middle">OR</text>
+  <text x="589" y="370" font-family="Arial Black, Arial" font-size="13" font-weight="bold" fill="white">OpenRouter</text>
+  <text x="589" y="388" font-family="Arial" font-size="11" fill="rgba(255,255,255,0.4)">GPT-4o-mini</text>
+  <text x="589" y="405" font-family="Arial" font-size="10" fill="rgba(255,255,255,0.3)">AI Model Routing</text>
+
+  <rect x="746" y="340" width="210" height="80" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <rect x="762" y="355" width="36" height="36" rx="8" fill="rgba(0,91,194,0.3)"/>
+  <text x="780" y="378" font-family="Arial" font-size="18" fill="white" text-anchor="middle">TV</text>
+  <text x="811" y="370" font-family="Arial Black, Arial" font-size="13" font-weight="bold" fill="white">Tavily</text>
+  <text x="811" y="388" font-family="Arial" font-size="11" fill="rgba(255,255,255,0.4)">v0.3.3</text>
+  <text x="811" y="405" font-family="Arial" font-size="10" fill="rgba(255,255,255,0.3)">Web Search API</text>
+
+  <!-- Infrastructure Section -->
+  <line x1="80" y1="445" x2="1120" y2="445" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+  <text x="80" y="475" font-family="Arial Black, Arial" font-size="16" font-weight="bold" fill="rgba(96,165,250,1)" letter-spacing="1">INFRASTRUCTURE</text>
+  <rect x="80" y="480" width="40" height="2" rx="1" fill="#3b82f6"/>
+
+  <rect x="80" y="495" width="210" height="80" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <rect x="96" y="510" width="36" height="36" rx="8" fill="rgba(0,0,0,0.6)"/>
+  <text x="114" y="533" font-family="Arial" font-size="18" fill="white" text-anchor="middle">V</text>
+  <text x="145" y="525" font-family="Arial Black, Arial" font-size="13" font-weight="bold" fill="white">Vercel</text>
+  <text x="145" y="543" font-family="Arial" font-size="11" fill="rgba(255,255,255,0.4)">Frontend Deploy</text>
+  <text x="145" y="560" font-family="Arial" font-size="10" fill="rgba(255,255,255,0.3)">Global CDN</text>
+
+  <rect x="302" y="495" width="210" height="80" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <rect x="318" y="510" width="36" height="36" rx="8" fill="rgba(70,130,180,0.3)"/>
+  <text x="336" y="533" font-family="Arial" font-size="18" fill="white" text-anchor="middle">R</text>
+  <text x="367" y="525" font-family="Arial Black, Arial" font-size="13" font-weight="bold" fill="white">Render</text>
+  <text x="367" y="543" font-family="Arial" font-size="11" fill="rgba(255,255,255,0.4)">Backend Deploy</text>
+  <text x="367" y="560" font-family="Arial" font-size="10" fill="rgba(255,255,255,0.3)">Python Hosting</text>
+
+  <rect x="524" y="495" width="210" height="80" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <rect x="540" y="510" width="36" height="36" rx="8" fill="rgba(0,53,67,0.5)"/>
+  <text x="558" y="533" font-family="Arial" font-size="18" fill="white" text-anchor="middle">DB</text>
+  <text x="589" y="525" font-family="Arial Black, Arial" font-size="13" font-weight="bold" fill="white">SQLite</text>
+  <text x="589" y="543" font-family="Arial" font-size="11" fill="rgba(255,255,255,0.4)">Database</text>
+  <text x="589" y="560" font-family="Arial" font-size="10" fill="rgba(255,255,255,0.3)">PostgreSQL ready</text>
+
+  <rect x="746" y="495" width="210" height="80" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <rect x="762" y="510" width="36" height="36" rx="8" fill="rgba(74,74,74,0.5)"/>
+  <text x="780" y="533" font-family="Arial" font-size="18" fill="white" text-anchor="middle">GH</text>
+  <text x="811" y="525" font-family="Arial Black, Arial" font-size="13" font-weight="bold" fill="white">GitHub</text>
+  <text x="811" y="543" font-family="Arial" font-size="11" fill="rgba(255,255,255,0.4)">Source Control</text>
+  <text x="811" y="560" font-family="Arial" font-size="10" fill="rgba(255,255,255,0.3)">Open Source MIT</text>
+
+  <!-- Right side CTA -->
+  <rect x="990" y="340" width="1" height="235" fill="rgba(255,255,255,0.06)"/>
+  <text x="1020" y="380" font-family="Arial Black, Arial" font-size="16" font-weight="bold" fill="white">Live Demo</text>
+  <text x="1020" y="405" font-family="Arial" font-size="12" fill="rgba(167,139,250,0.9)">kw-agentx-ai.vercel.app</text>
+  <text x="1020" y="440" font-family="Arial Black, Arial" font-size="16" font-weight="bold" fill="white">GitHub</text>
+  <text x="1020" y="465" font-family="Arial" font-size="11" fill="rgba(167,139,250,0.9)">khanzadigithubid/</text>
+  <text x="1020" y="482" font-family="Arial" font-size="11" fill="rgba(167,139,250,0.9)">AgentX-Autonomous</text>
+  <text x="1020" y="520" font-family="Arial Black, Arial" font-size="16" font-weight="bold" fill="white">License</text>
+  <text x="1020" y="545" font-family="Arial" font-size="12" fill="rgba(52,211,153,0.9)">MIT — Open Source</text>
+
+  <!-- Bottom accent -->
+  <rect x="0" y="624" width="1200" height="4" fill="url(#purpleBtn2)"/>
+</svg>
