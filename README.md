@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://img.shields.io/badge/⚡-AgentX-7c3aed?style=for-the-badge&labelColor=0f0a2e" height="40"/>
-
 # AgentX — Autonomous Multi-Agent AI System
 
 <p>
@@ -27,158 +25,115 @@
 
 <br/>
 
-**[🌐 Live Demo](https://kw-agentx-ai.vercel.app)** &nbsp;·&nbsp; **[📖 API Docs](https://agentx-autonomous-multi-agent-ai-system.onrender.com/docs)** &nbsp;·&nbsp; **[🐛 Report Bug](https://github.com/khanzadigithubid/AgentX-Autonomous-Multi-Agent-AI-System/issues)** &nbsp;·&nbsp; **[⭐ Star this repo](https://github.com/khanzadigithubid/AgentX-Autonomous-Multi-Agent-AI-System)**
+**[Live Demo](https://kw-agentx-ai.vercel.app)** &nbsp;·&nbsp; **[API Docs](https://agentx-autonomous-multi-agent-ai-system.onrender.com/docs)** &nbsp;·&nbsp; **[Report Bug](https://github.com/khanzadigithubid/AgentX-Autonomous-Multi-Agent-AI-System/issues)** &nbsp;·&nbsp; **[Star this repo](https://github.com/khanzadigithubid/AgentX-Autonomous-Multi-Agent-AI-System)**
 
 </div>
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
-- [✨ Features](#-features)
-- [🤖 AI Agents](#-ai-agents)
-- [🏗️ Architecture](#️-architecture)
-- [🛠️ Tech Stack](#️-tech-stack)
-- [🚀 Quick Start](#-quick-start)
-- [🌐 Deployment](#-deployment)
-- [📡 API Reference](#-api-reference)
-- [📁 Project Structure](#-project-structure)
-- [🔧 Environment Variables](#-environment-variables)
-- [📄 License](#-license)
+- [Features](#features)
+- [AI Agents](#ai-agents)
+- [Architecture](#architecture)
+- [Tech Stack](#tech-stack)
+- [Quick Start](#quick-start)
+- [Deployment](#deployment)
+- [API Reference](#api-reference)
+- [Project Structure](#project-structure)
+- [Environment Variables](#environment-variables)
+- [License](#license)
 
 ---
 
-## ✨ Features
+## Features
 
 | Feature | Description |
 |---------|-------------|
-| 🤖 **7 AI Agents** | Specialized agents for every task type |
-| ⚡ **LangGraph Workflows** | Stateful multi-agent orchestration |
-| 📄 **RAG System** | Upload & query PDF, DOCX, TXT, MD, CSV |
-| 🔍 **Web Research** | Real-time internet search via Tavily |
-| 🧠 **Memory System** | Semantic & episodic long-term memory |
-| 📊 **Analytics Dashboard** | Real-time metrics & performance charts |
-| 🔐 **JWT Auth** | Secure login, register, token refresh |
-| 🌙 **Dark / Light Theme** | Full theme support with smooth transitions |
-| 📱 **Responsive Design** | Mobile, tablet & desktop ready |
-| 🔔 **Notifications** | Real-time activity notifications |
-| 🔎 **Smart Search** | Search across tasks and agents |
-| 📈 **Live Updates** | Auto-refreshing data with WebSocket |
+| **7 AI Agents** | Specialized agents for every task type |
+| **LangGraph Workflows** | Stateful multi-agent orchestration |
+| **RAG System** | Upload and query PDF, DOCX, TXT, MD, CSV |
+| **Web Research** | Real-time internet search via Tavily |
+| **Memory System** | Semantic and episodic long-term memory |
+| **Analytics Dashboard** | Real-time metrics and performance charts |
+| **JWT Auth** | Secure login, register, token refresh |
+| **Dark / Light Theme** | Full theme support with smooth transitions |
+| **Responsive Design** | Mobile, tablet and desktop ready |
+| **Notifications** | Real-time activity notifications |
+| **Smart Search** | Search across tasks and agents |
+| **Live Updates** | Auto-refreshing data with WebSocket |
 
 ---
 
-## 🤖 AI Agents
+## AI Agents
 
-<table>
-  <thead>
-    <tr>
-      <th>Icon</th>
-      <th>Agent</th>
-      <th>Role</th>
-      <th>Specialization</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>🎯</td>
-      <td><b>Manager Agent</b></td>
-      <td>Orchestrator</td>
-      <td>Plans execution, routes tasks to right agents</td>
-    </tr>
-    <tr>
-      <td>🔍</td>
-      <td><b>Research Agent</b></td>
-      <td>Researcher</td>
-      <td>Web search, information gathering, citations</td>
-    </tr>
-    <tr>
-      <td>📋</td>
-      <td><b>Planning Agent</b></td>
-      <td>Strategist</td>
-      <td>Task decomposition, step-by-step execution plans</td>
-    </tr>
-    <tr>
-      <td>💻</td>
-      <td><b>Coding Agent</b></td>
-      <td>Developer</td>
-      <td>Code generation, debugging, documentation</td>
-    </tr>
-    <tr>
-      <td>📊</td>
-      <td><b>Data Analysis Agent</b></td>
-      <td>Analyst</td>
-      <td>Statistical analysis, pattern recognition, insights</td>
-    </tr>
-    <tr>
-      <td>✍️</td>
-      <td><b>Content Agent</b></td>
-      <td>Writer</td>
-      <td>Writing, summarization, content creation</td>
-    </tr>
-    <tr>
-      <td>✅</td>
-      <td><b>QA Agent</b></td>
-      <td>Verifier</td>
-      <td>Quality scoring, accuracy verification, review</td>
-    </tr>
-  </tbody>
-</table>
+| Agent | Role | Specialization |
+|-------|------|----------------|
+| **Manager Agent** | Orchestrator | Plans execution, routes tasks to right agents |
+| **Research Agent** | Researcher | Web search, information gathering, citations |
+| **Planning Agent** | Strategist | Task decomposition, step-by-step execution plans |
+| **Coding Agent** | Developer | Code generation, debugging, documentation |
+| **Data Analysis Agent** | Analyst | Statistical analysis, pattern recognition, insights |
+| **Content Agent** | Writer | Writing, summarization, content creation |
+| **QA Agent** | Verifier | Quality scoring, accuracy verification, review |
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```
-┌─────────────────────────────────────────────────────────────────────┐
-│                         AgentX Platform                             │
-│                                                                      │
-│   ┌─────────────────────────────────────────────────────────────┐   │
-│   │                    Next.js Frontend                          │   │
-│   │  Dashboard │ Tasks │ Research │ Documents │ Analytics        │   │
-│   └───────────────────────────┬─────────────────────────────────┘   │
-│                                │ REST API + WebSocket                │
-│   ┌───────────────────────────▼─────────────────────────────────┐   │
-│   │                    FastAPI Backend                           │   │
-│   │  Auth │ Tasks │ Documents │ Memory │ Analytics │ Agents      │   │
-│   └───────────────────────────┬─────────────────────────────────┘   │
-│                                │                                     │
-│   ┌───────────────────────────▼─────────────────────────────────┐   │
-│   │                  LangGraph Orchestration                     │   │
-│   │                                                              │   │
-│   │   User Request → 🎯 Manager → Routes to Agents              │   │
-│   │                                                              │   │
-│   │   🔍 Research ──┐                                           │   │
-│   │   📋 Planning ──┤                                           │   │
-│   │   💻 Coding  ──┼──→ 🎯 Manager → ✅ QA → Final Result      │   │
-│   │   📊 Data    ──┤                                           │   │
-│   │   ✍️  Content ──┘                                           │   │
-│   └─────────────────────────────────────────────────────────────┘   │
-│                                                                      │
-│   ┌──────────────┐  ┌──────────────┐  ┌──────────────────────────┐  │
-│   │   SQLite DB  │  │  OpenRouter  │  │      Tavily Search        │  │
-│   │  (PostgreSQL │  │  GPT-4o-mini │  │   Real-time Web Data      │  │
-│   │  production) │  │   AI Models  │  │                          │  │
-│   └──────────────┘  └──────────────┘  └──────────────────────────┘  │
-└─────────────────────────────────────────────────────────────────────┘
++---------------------------------------------------------------------+
+|                         AgentX Platform                             |
+|                                                                      |
+|   +-------------------------------------------------------------+   |
+|   |                    Next.js Frontend                          |   |
+|   |  Dashboard | Tasks | Research | Documents | Analytics        |   |
+|   +-----------------------------+-------------------------------+   |
+|                                 | REST API + WebSocket               |
+|   +-----------------------------v-------------------------------+   |
+|   |                    FastAPI Backend                           |   |
+|   |  Auth | Tasks | Documents | Memory | Analytics | Agents     |   |
+|   +-----------------------------+-------------------------------+   |
+|                                 |                                    |
+|   +-----------------------------v-------------------------------+   |
+|   |                  LangGraph Orchestration                     |   |
+|   |                                                              |   |
+|   |   User Request --> Manager Agent --> Routes to Agents        |   |
+|   |                                                              |   |
+|   |   Research Agent  --+                                        |   |
+|   |   Planning Agent  --+                                        |   |
+|   |   Coding Agent    --+--> Manager --> QA Agent --> Result     |   |
+|   |   Data Agent      --+                                        |   |
+|   |   Content Agent   --+                                        |   |
+|   +--------------------------------------------------------------+   |
+|                                                                      |
+|   +--------------+  +--------------+  +------------------------+    |
+|   |   SQLite DB  |  |  OpenRouter  |  |     Tavily Search       |    |
+|   | (PostgreSQL  |  | GPT-4o-mini  |  |  Real-time Web Data     |    |
+|   |  production) |  |  AI Models   |  |                         |    |
+|   +--------------+  +--------------+  +------------------------+    |
++---------------------------------------------------------------------+
 ```
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-### 🎨 Frontend
+### Frontend
+
 | Technology | Version | Purpose |
 |-----------|---------|---------|
 | ![Next.js](https://img.shields.io/badge/Next.js-black?logo=next.js&logoColor=white&style=flat-square) | 14.2 | React framework with App Router |
 | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=flat-square) | 5.5 | Type safety |
 | ![Tailwind](https://img.shields.io/badge/Tailwind-38bdf8?logo=tailwindcss&logoColor=white&style=flat-square) | 3.4 | Utility-first styling |
-| ![Framer](https://img.shields.io/badge/Framer_Motion-black?logo=framer&logoColor=white&style=flat-square) | 11.2 | Animations & transitions |
+| ![Framer](https://img.shields.io/badge/Framer_Motion-black?logo=framer&logoColor=white&style=flat-square) | 11.2 | Animations and transitions |
 | ![React Icons](https://img.shields.io/badge/React_Icons-e91e63?logo=react&logoColor=white&style=flat-square) | 5.x | Icon library (Remix Icons) |
 | ![TanStack](https://img.shields.io/badge/TanStack_Query-ff4154?logo=reactquery&logoColor=white&style=flat-square) | 5.45 | Server state management |
 | ![Zustand](https://img.shields.io/badge/Zustand-brown?logo=react&logoColor=white&style=flat-square) | 4.5 | Client state management |
 | ![Recharts](https://img.shields.io/badge/Recharts-22b5bf?logo=react&logoColor=white&style=flat-square) | 2.12 | Data visualization charts |
 
-### ⚙️ Backend
+### Backend
+
 | Technology | Version | Purpose |
 |-----------|---------|---------|
 | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white&style=flat-square) | 0.111 | High-performance Python API |
@@ -192,9 +147,9 @@
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
-### 📋 Prerequisites
+### Prerequisites
 
 ```bash
 # Required
@@ -202,18 +157,18 @@ Python 3.11+
 Node.js 18+
 
 # API Keys needed
-OpenRouter API key  →  https://openrouter.ai  (free tier available)
-Tavily API key      →  https://tavily.com     (free tier available)
+OpenRouter API key  -->  https://openrouter.ai  (free tier available)
+Tavily API key      -->  https://tavily.com     (free tier available)
 ```
 
-### 1️⃣ Clone Repository
+### 1. Clone Repository
 
 ```bash
 git clone https://github.com/khanzadigithubid/AgentX-Autonomous-Multi-Agent-AI-System.git
 cd "AgentX-Autonomous-Multi-Agent-AI-System"
 ```
 
-### 2️⃣ Backend Setup
+### 2. Backend Setup
 
 ```bash
 cd backend
@@ -224,7 +179,7 @@ pip install -r requirements.txt
 # Setup environment
 cp .env.example .env
 
-# Edit .env — add your API keys:
+# Edit .env and add your API keys:
 # OPENROUTER_API_KEY=sk-or-v1-...
 # TAVILY_API_KEY=tvly-...
 
@@ -232,7 +187,7 @@ cp .env.example .env
 uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
 ```
 
-### 3️⃣ Frontend Setup
+### 3. Frontend Setup
 
 ```bash
 cd frontend
@@ -247,29 +202,29 @@ echo "NEXT_PUBLIC_API_URL=http://localhost:8000/api/v1" > .env.local
 npm run dev
 ```
 
-### 4️⃣ Open in Browser
+### 4. Open in Browser
 
 | Service | URL |
 |---------|-----|
-| 🌐 Frontend | http://localhost:3000 |
-| ⚙️ Backend API | http://localhost:8000 |
-| 📖 Swagger Docs | http://localhost:8000/docs |
+| Frontend | http://localhost:3000 |
+| Backend API | http://localhost:8000 |
+| Swagger Docs | http://localhost:8000/docs |
 
 ---
 
-## 🌐 Deployment
+## Deployment
 
-### 🔴 Live Deployment
+### Live Deployment
 
 | Service | Platform | URL |
 |---------|----------|-----|
-| 🌐 Frontend | Vercel | https://kw-agentx-ai.vercel.app |
-| ⚙️ Backend | Render | https://agentx-autonomous-multi-agent-ai-system.onrender.com |
-| 📖 API Docs | Render | https://agentx-autonomous-multi-agent-ai-system.onrender.com/docs |
+| Frontend | Vercel | https://kw-agentx-ai.vercel.app |
+| Backend | Render | https://agentx-autonomous-multi-agent-ai-system.onrender.com |
+| API Docs | Render | https://agentx-autonomous-multi-agent-ai-system.onrender.com/docs |
 
-### 🚀 Deploy Your Own
+### Deploy Your Own
 
-**Backend → [Render.com](https://render.com)** (Free)
+**Backend on [Render.com](https://render.com)** (Free)
 
 ```yaml
 Root Directory: backend
@@ -279,6 +234,7 @@ Runtime:        Python 3.11
 ```
 
 Required environment variables:
+
 ```env
 OPENROUTER_API_KEY=sk-or-v1-...
 TAVILY_API_KEY=tvly-...
@@ -287,7 +243,7 @@ JWT_SECRET_KEY=your-secret-key-here
 APP_SECRET_KEY=your-app-secret-here
 ```
 
-**Frontend → [Vercel.com](https://vercel.com)** (Free)
+**Frontend on [Vercel.com](https://vercel.com)** (Free)
 
 ```yaml
 Root Directory: frontend
@@ -295,27 +251,30 @@ Framework:      Next.js
 ```
 
 Required environment variable:
+
 ```env
 NEXT_PUBLIC_API_URL=https://your-render-service.onrender.com/api/v1
 ```
 
 ---
 
-## 📡 API Reference
+## API Reference
 
-### 🔐 Authentication
+### Authentication
+
 ```http
 POST   /api/v1/auth/register          # Create new account
-POST   /api/v1/auth/login             # Login & get tokens
+POST   /api/v1/auth/login             # Login and get tokens
 GET    /api/v1/auth/me                # Get current user
 POST   /api/v1/auth/refresh           # Refresh access token
 PATCH  /api/v1/auth/me                # Update profile
 POST   /api/v1/auth/change-password   # Change password
 ```
 
-### ⚡ Tasks
+### Tasks
+
 ```http
-POST   /api/v1/tasks/                 # Create & execute task
+POST   /api/v1/tasks/                 # Create and execute task
 GET    /api/v1/tasks/                 # List all tasks
 GET    /api/v1/tasks/{id}             # Get task details
 POST   /api/v1/tasks/{id}/approve     # Approve pending task
@@ -323,7 +282,8 @@ POST   /api/v1/tasks/{id}/cancel      # Cancel running task
 GET    /api/v1/tasks/{id}/logs        # Get execution logs
 ```
 
-### 📄 Documents (RAG)
+### Documents (RAG)
+
 ```http
 POST   /api/v1/documents/upload       # Upload document
 GET    /api/v1/documents/             # List documents
@@ -331,7 +291,8 @@ POST   /api/v1/documents/query        # AI query over documents
 DELETE /api/v1/documents/{id}         # Delete document
 ```
 
-### 🤖 Agents
+### Agents
+
 ```http
 GET    /api/v1/agents/                # List all agents
 GET    /api/v1/agents/{type}          # Get agent details
@@ -339,14 +300,16 @@ PATCH  /api/v1/agents/{type}          # Update agent config
 GET    /api/v1/agents/metrics/summary # Agent performance metrics
 ```
 
-### 📊 Analytics
+### Analytics
+
 ```http
 GET    /api/v1/analytics/dashboard    # Dashboard stats
 GET    /api/v1/analytics/trends       # Task trends (n days)
 GET    /api/v1/analytics/agent-usage  # Agent usage distribution
 ```
 
-### 🧠 Memory
+### Memory
+
 ```http
 GET    /api/v1/memory/                # List memories
 POST   /api/v1/memory/                # Create memory entry
@@ -356,25 +319,25 @@ DELETE /api/v1/memory/                # Clear all memories
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 AgentX/
-├── 📂 backend/
-│   ├── 📂 app/
-│   │   ├── 📂 agents/              # 7 AI agents
-│   │   │   ├── 🎯 manager_agent.py
-│   │   │   ├── 🔍 research_agent.py
-│   │   │   ├── 📋 planning_agent.py
-│   │   │   ├── 💻 coding_agent.py
-│   │   │   ├── 📊 data_analysis_agent.py
-│   │   │   ├── ✍️  content_agent.py
-│   │   │   ├── ✅ qa_agent.py
+├── backend/
+│   ├── app/
+│   │   ├── agents/              # 7 AI agents
+│   │   │   ├── manager_agent.py
+│   │   │   ├── research_agent.py
+│   │   │   ├── planning_agent.py
+│   │   │   ├── coding_agent.py
+│   │   │   ├── data_analysis_agent.py
+│   │   │   ├── content_agent.py
+│   │   │   ├── qa_agent.py
 │   │   │   ├── base.py             # Base agent class
 │   │   │   └── llm_client.py       # OpenRouter wrapper
-│   │   ├── 📂 api/
+│   │   ├── api/
 │   │   │   ├── deps.py             # Auth dependencies
-│   │   │   └── 📂 routes/          # API endpoints
+│   │   │   └── routes/             # API endpoints
 │   │   │       ├── auth.py
 │   │   │       ├── tasks.py
 │   │   │       ├── agents.py
@@ -382,88 +345,88 @@ AgentX/
 │   │   │       ├── analytics.py
 │   │   │       ├── memory.py
 │   │   │       └── websocket.py
-│   │   ├── 📂 core/
-│   │   │   ├── config.py           # Settings & env vars
-│   │   │   ├── security.py         # JWT & bcrypt
+│   │   ├── core/
+│   │   │   ├── config.py           # Settings and env vars
+│   │   │   ├── security.py         # JWT and bcrypt
 │   │   │   └── logging.py          # Structured logging
-│   │   ├── 📂 db/
+│   │   ├── db/
 │   │   │   ├── base.py             # DB connection
-│   │   │   └── 📂 models/          # SQLAlchemy models
-│   │   ├── 📂 services/            # Business logic
-│   │   ├── 📂 workflows/
+│   │   │   └── models/             # SQLAlchemy models
+│   │   ├── services/               # Business logic
+│   │   ├── workflows/
 │   │   │   └── graph.py            # LangGraph workflow
 │   │   └── main.py                 # FastAPI entry point
 │   ├── requirements.txt
 │   └── runtime.txt                 # Python 3.11.9
 │
-├── 📂 frontend/
-│   ├── 📂 src/
-│   │   ├── 📂 app/
-│   │   │   ├── 📂 (auth)/          # Login, Register pages
-│   │   │   └── 📂 dashboard/       # All dashboard pages
+├── frontend/
+│   ├── src/
+│   │   ├── app/
+│   │   │   ├── (auth)/             # Login, Register pages
+│   │   │   └── dashboard/          # All dashboard pages
 │   │   │       ├── page.tsx        # Overview
-│   │   │       ├── agents/         # AI Agents
-│   │   │       ├── tasks/          # Task management
-│   │   │       ├── research/       # Web research
-│   │   │       ├── documents/      # RAG documents
-│   │   │       ├── memory/         # Agent memory
-│   │   │       ├── logs/           # Execution logs
-│   │   │       ├── analytics/      # Performance charts
-│   │   │       ├── workflows/      # Pipeline visualization
-│   │   │       └── settings/       # User settings
-│   │   ├── 📂 components/
+│   │   │       ├── agents/
+│   │   │       ├── tasks/
+│   │   │       ├── research/
+│   │   │       ├── documents/
+│   │   │       ├── memory/
+│   │   │       ├── logs/
+│   │   │       ├── analytics/
+│   │   │       ├── workflows/
+│   │   │       └── settings/
+│   │   ├── components/
 │   │   │   ├── layout/             # Sidebar, TopBar
-│   │   │   ├── tasks/              # Task components
-│   │   │   ├── agents/             # Agent cards
-│   │   │   └── charts/             # Chart components
-│   │   ├── 📂 lib/
+│   │   │   ├── tasks/
+│   │   │   ├── agents/
+│   │   │   └── charts/
+│   │   ├── lib/
 │   │   │   └── api.ts              # Axios API client
-│   │   ├── 📂 store/
+│   │   ├── store/
 │   │   │   └── authStore.ts        # Zustand auth store
-│   │   └── 📂 types/
+│   │   └── types/
 │   │       └── index.ts            # TypeScript types
 │   ├── next.config.js
 │   ├── tailwind.config.ts
 │   └── vercel.json
 │
-├── 📂 docker/                      # Docker configuration
+├── docker/
 │   ├── Dockerfile.backend
 │   ├── Dockerfile.frontend
 │   └── docker-compose.yml
 │
-└── 📄 README.md
+└── README.md
 ```
 
 ---
 
-## 🔧 Environment Variables
+## Environment Variables
 
 ### Backend `backend/.env`
 
 ```env
-# ── Application ─────────────────────────────────────────
+# Application
 APP_NAME=AgentX
 APP_ENV=production
 DEBUG=false
 
-# ── Database ────────────────────────────────────────────
+# Database
 DATABASE_URL=sqlite+aiosqlite:///./agentx.db
 
-# ── AI Keys ─────────────────────────────────────────────
-OPENROUTER_API_KEY=sk-or-v1-...        # https://openrouter.ai
+# AI Keys
+OPENROUTER_API_KEY=sk-or-v1-...
 OPENROUTER_BASE_URL=https://openrouter.ai/api/v1
 DEFAULT_MODEL=openai/gpt-4o-mini
-TAVILY_API_KEY=tvly-...                # https://tavily.com
+TAVILY_API_KEY=tvly-...
 
-# ── Security ────────────────────────────────────────────
+# Security
 JWT_SECRET_KEY=your-jwt-secret-min-32-chars
 APP_SECRET_KEY=your-app-secret-min-32-chars
 ACCESS_TOKEN_EXPIRE_MINUTES=60
 
-# ── CORS ────────────────────────────────────────────────
+# CORS
 ALLOWED_ORIGINS=["https://your-app.vercel.app","http://localhost:3000"]
 
-# ── Storage ─────────────────────────────────────────────
+# Storage
 UPLOAD_DIR=./uploads
 MAX_FILE_SIZE_MB=50
 ```
@@ -476,24 +439,24 @@ NEXT_PUBLIC_API_URL=http://localhost:8000/api/v1
 
 ---
 
-## 🖥️ Pages Overview
+## Pages Overview
 
 | Page | Route | Description |
 |------|-------|-------------|
-| 🏠 Dashboard | `/dashboard` | Stats, charts, recent tasks |
-| 🤖 Agents | `/dashboard/agents` | 7 AI agents with metrics |
-| ✅ Tasks | `/dashboard/tasks` | Create & manage tasks |
-| 🔍 Research | `/dashboard/research` | AI web research workspace |
-| 📄 Documents | `/dashboard/documents` | Upload & RAG query |
-| 🔀 Workflows | `/dashboard/workflows` | Pipeline visualization |
-| 🧠 Memory | `/dashboard/memory` | Agent memory store |
-| 📋 Logs | `/dashboard/logs` | Real-time execution logs |
-| 📊 Analytics | `/dashboard/analytics` | Performance metrics |
-| ⚙️ Settings | `/dashboard/settings` | Profile & configuration |
+| Dashboard | `/dashboard` | Stats, charts, recent tasks |
+| Agents | `/dashboard/agents` | 7 AI agents with metrics |
+| Tasks | `/dashboard/tasks` | Create and manage tasks |
+| Research | `/dashboard/research` | AI web research workspace |
+| Documents | `/dashboard/documents` | Upload and RAG query |
+| Workflows | `/dashboard/workflows` | Pipeline visualization |
+| Memory | `/dashboard/memory` | Agent memory store |
+| Logs | `/dashboard/logs` | Real-time execution logs |
+| Analytics | `/dashboard/analytics` | Performance metrics |
+| Settings | `/dashboard/settings` | Profile and configuration |
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
@@ -505,7 +468,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
 
@@ -513,7 +476,7 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 <div align="center">
 
-### Built with ❤️ using
+### Built with
 
 ![LangGraph](https://img.shields.io/badge/LangGraph-7c3aed?style=for-the-badge&logo=langchain&logoColor=white)
 ![OpenRouter](https://img.shields.io/badge/OpenRouter-ff6b35?style=for-the-badge&logo=openai&logoColor=white)
@@ -522,10 +485,10 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 <br/>
 
-**[🌐 Live Demo](https://kw-agentx-ai.vercel.app)** &nbsp;·&nbsp; **[📖 API Docs](https://agentx-autonomous-multi-agent-ai-system.onrender.com/docs)** &nbsp;·&nbsp; **[⭐ Give a Star](https://github.com/khanzadigithubid/AgentX-Autonomous-Multi-Agent-AI-System)**
+**[Live Demo](https://kw-agentx-ai.vercel.app)** &nbsp;·&nbsp; **[API Docs](https://agentx-autonomous-multi-agent-ai-system.onrender.com/docs)** &nbsp;·&nbsp; **[Give a Star](https://github.com/khanzadigithubid/AgentX-Autonomous-Multi-Agent-AI-System)**
 
 <br/>
 
-*If you found this project useful, please consider giving it a ⭐ star on GitHub!*
+*If you found this project useful, please consider giving it a star on GitHub.*
 
 </div>
