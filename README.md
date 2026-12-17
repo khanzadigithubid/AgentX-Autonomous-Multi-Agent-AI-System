@@ -2,6 +2,8 @@
 
 # AgentX — Autonomous Multi-Agent AI System
 
+![AgentX Dashboard](docs/banner.svg)
+
 <p>
   <img src="https://img.shields.io/badge/Next.js-14.2-black?style=flat-square&logo=next.js" />
   <img src="https://img.shields.io/badge/FastAPI-0.111-009688?style=flat-square&logo=fastapi" />
