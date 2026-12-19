@@ -124,3 +124,140 @@ export interface ExecutionLog {
   metadata?: Record<string, unknown>;
   timestamp: string;
 }
+
+// ─── Observability types ───────────────────────────────────────────────────────
+
+export interface AgentExecution {
+  id: string;
+  task_id: string;
+  agent_type: string;
+  execution_order: number;
+  input_summary?: string;
+  output_summary?: string;
+  full_output?: string;
+  status: "running" | "completed" | "failed" | "skipped";
+  started_at: string;
+  completed_at?: string;
+  duration_ms: number;
+  tokens_used: number;
+  model_used?: string;
+  tools_used: string[];
+  error_message?: string;
+  warnings: string[];
+  exec_metadata: Record<string, unknown>;
+}
+
+export interface AgentHandoff {
+  id: string;
+  task_id: string;
+  from_agent: string;
+  to_agent: string;
+  from_execution_id?: string;
+  to_execution_id?: string;
+  handoff_type: string;
+  instructions?: string;
+  handoff_at: string;
+}
+
+export interface DecisionLog {
+  id: string;
+  task_id: string;
+  agent_execution_id?: string;
+  agent_type: string;
+  decision_type: string;
+  description: string;
+  reasoning?: string;
+  previous_version_id?: string;
+  new_version_id?: string;
+  decision_metadata: Record<string, unknown>;
+  created_at: string;
+}
+
+export interface OutputVersion {
+  id: string;
+  task_id: string;
+  agent_execution_id?: string;
+  agent_type: string;
+  version_number: number;
+  content: string;
+  content_hash?: string;
+  change_summary?: string;
+  change_reason?: string;
+  is_final: boolean;
+  previous_version_id?: string;
+  created_at: string;
+}
+
+export interface QAIssue {
+  id: string;
+  qa_review_id: string;
+  task_id: string;
+  severity: "critical" | "major" | "minor" | "info";
+  category: string;
+  description: string;
+  suggestion?: string;
+  affected_agent?: string;
+  resolved: boolean;
+  resolution_note?: string;
+  created_at: string;
+}
+
+export interface QAReview {
+  id: string;
+  task_id: string;
+  qa_execution_id?: string;
+  target_execution_id?: string;
+  verdict: "PASS" | "PASS_WITH_WARNINGS" | "FAIL";
+  quality_score: number;
+  completeness_score: number;
+  accuracy_score: number;
+  summary?: string;
+  strengths: string[];
+  approved: boolean;
+  correction_requested: boolean;
+  correction_target_agent?: string;
+  correction_instructions?: string;
+  correction_applied: boolean;
+  review_round: number;
+  created_at: string;
+  issues: QAIssue[];
+}
+
+export interface WorkflowTrace {
+  id: string;
+  task_id: string;
+  agent_sequence: Array<{
+    agent: string;
+    execution_id: string;
+    status: string;
+    duration_ms: number;
+    tokens: number;
+    timestamp: string;
+  }>;
+  total_agents: number;
+  successful_agents: number;
+  failed_agents: number;
+  workflow_status: string;
+  total_duration_ms: number;
+  total_tokens: number;
+  qa_verdict?: string;
+  qa_score?: number;
+  qa_issues_count: number;
+  qa_corrections_count: number;
+  started_at: string;
+  completed_at?: string;
+  trace_metadata: Record<string, unknown>;
+}
+
+export interface ObservabilitySummary {
+  total_executions: number;
+  successful_executions: number;
+  failed_executions: number;
+  avg_duration_ms: number;
+  total_qa_reviews: number;
+  qa_pass_rate: number;
+  total_issues: number;
+  critical_issues: number;
+  total_decisions: number;
+  total_versions: number;
+}

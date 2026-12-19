@@ -21,8 +21,9 @@ import app.db.models.user       # noqa
 import app.db.models.task       # noqa
 import app.db.models.memory     # noqa
 import app.db.models.agent      # noqa
+import app.db.models.observability  # noqa
 
-from app.api.routes import auth, tasks, agents, documents, analytics, memory
+from app.api.routes import auth, tasks, agents, documents, analytics, memory, observability
 from app.api.routes.websocket import router as ws_router
 
 configure_logging(debug=settings.DEBUG)
@@ -78,12 +79,13 @@ async def global_exception_handler(request: Request, exc: Exception):
 
 # ── Routers ────────────────────────────────────────────────────────────────────
 API_PREFIX = "/api/v1"
-app.include_router(auth.router,      prefix=API_PREFIX)
-app.include_router(tasks.router,     prefix=API_PREFIX)
-app.include_router(agents.router,    prefix=API_PREFIX)
-app.include_router(documents.router, prefix=API_PREFIX)
-app.include_router(analytics.router, prefix=API_PREFIX)
-app.include_router(memory.router,    prefix=API_PREFIX)
+app.include_router(auth.router,          prefix=API_PREFIX)
+app.include_router(tasks.router,         prefix=API_PREFIX)
+app.include_router(agents.router,        prefix=API_PREFIX)
+app.include_router(documents.router,     prefix=API_PREFIX)
+app.include_router(analytics.router,     prefix=API_PREFIX)
+app.include_router(memory.router,        prefix=API_PREFIX)
+app.include_router(observability.router, prefix=API_PREFIX)
 app.include_router(ws_router)
 
 

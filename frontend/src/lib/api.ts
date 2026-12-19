@@ -145,3 +145,40 @@ export const analyticsApi = {
   trends:    (days?: number) => api.get("/analytics/trends", { params: { days } }).then((r) => r.data),
   agentUsage: ()           => api.get("/analytics/agent-usage").then((r) => r.data),
 };
+
+export const observabilityApi = {
+  // Summary
+  summary: () => api.get("/observability/summary").then((r) => r.data),
+
+  // Executions
+  executions: (taskId: string) =>
+    api.get(`/observability/tasks/${taskId}/executions`).then((r) => r.data),
+  execution: (taskId: string, execId: string) =>
+    api.get(`/observability/tasks/${taskId}/executions/${execId}`).then((r) => r.data),
+
+  // Handoffs
+  handoffs: (taskId: string) =>
+    api.get(`/observability/tasks/${taskId}/handoffs`).then((r) => r.data),
+
+  // Decision audit trail
+  decisions: (taskId: string, params?: { agent_type?: string; decision_type?: string }) =>
+    api.get(`/observability/tasks/${taskId}/decisions`, { params }).then((r) => r.data),
+
+  // Output versions
+  versions: (taskId: string, agentType?: string) =>
+    api.get(`/observability/tasks/${taskId}/versions`, {
+      params: agentType ? { agent_type: agentType } : undefined,
+    }).then((r) => r.data),
+  compareVersions: (versionId: string) =>
+    api.get(`/observability/versions/${versionId}/compare`).then((r) => r.data),
+
+  // QA
+  qaReviews: (taskId: string) =>
+    api.get(`/observability/tasks/${taskId}/qa-reviews`).then((r) => r.data),
+  qaIssues: (taskId: string, params?: { severity?: string; resolved?: boolean }) =>
+    api.get(`/observability/tasks/${taskId}/qa-issues`, { params }).then((r) => r.data),
+
+  // Workflow trace
+  trace: (taskId: string) =>
+    api.get(`/observability/tasks/${taskId}/trace`).then((r) => r.data),
+};

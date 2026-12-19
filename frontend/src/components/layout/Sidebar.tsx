@@ -8,6 +8,7 @@ import {
   RiSearchLine, RiFileTextLine, RiBrainLine, RiFileList2Line,
   RiBarChartBoxLine, RiSettings3Line, RiFlashlightLine,
   RiLogoutBoxLine, RiArrowLeftSLine, RiArrowRightSLine, RiCloseLine,
+  RiEyeLine,
 } from "react-icons/ri";
 import { clsx } from "clsx";
 import { useState } from "react";
@@ -15,16 +16,17 @@ import { useAuthStore } from "@/store/authStore";
 import { useRouter } from "next/navigation";
 
 const NAV_ITEMS = [
-  { href: "/dashboard",           icon: RiDashboardLine,   label: "Overview",   section: "main"     },
-  { href: "/dashboard/agents",    icon: RiRobot2Line,      label: "Agents",     section: "main"     },
-  { href: "/dashboard/tasks",     icon: RiListCheck2,      label: "Tasks",      section: "main"     },
-  { href: "/dashboard/research",  icon: RiSearchLine,      label: "Research",   section: "main"     },
-  { href: "/dashboard/documents", icon: RiFileTextLine,    label: "Documents",  section: "main"     },
-  { href: "/dashboard/workflows", icon: RiGitBranchLine,   label: "Workflows",  section: "tools"    },
-  { href: "/dashboard/memory",    icon: RiBrainLine,       label: "Memory",     section: "tools"    },
-  { href: "/dashboard/logs",      icon: RiFileList2Line,   label: "Logs",       section: "tools"    },
-  { href: "/dashboard/analytics", icon: RiBarChartBoxLine, label: "Analytics",  section: "tools"    },
-  { href: "/dashboard/settings",  icon: RiSettings3Line,   label: "Settings",   section: "settings" },
+  { href: "/dashboard",                icon: RiDashboardLine,   label: "Overview",      section: "main"     },
+  { href: "/dashboard/agents",         icon: RiRobot2Line,      label: "Agents",        section: "main"     },
+  { href: "/dashboard/tasks",          icon: RiListCheck2,      label: "Tasks",         section: "main"     },
+  { href: "/dashboard/research",       icon: RiSearchLine,      label: "Research",      section: "main"     },
+  { href: "/dashboard/documents",      icon: RiFileTextLine,    label: "Documents",     section: "main"     },
+  { href: "/dashboard/observability",  icon: RiEyeLine,         label: "Observability", section: "tools"    },
+  { href: "/dashboard/workflows",      icon: RiGitBranchLine,   label: "Workflows",     section: "tools"    },
+  { href: "/dashboard/memory",         icon: RiBrainLine,       label: "Memory",        section: "tools"    },
+  { href: "/dashboard/logs",           icon: RiFileList2Line,   label: "Logs",          section: "tools"    },
+  { href: "/dashboard/analytics",      icon: RiBarChartBoxLine, label: "Analytics",     section: "tools"    },
+  { href: "/dashboard/settings",       icon: RiSettings3Line,   label: "Settings",      section: "settings" },
 ];
 
 interface SidebarProps {
