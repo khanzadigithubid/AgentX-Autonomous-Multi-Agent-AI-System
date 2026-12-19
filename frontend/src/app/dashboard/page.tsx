@@ -127,7 +127,7 @@ export default function DashboardPage() {
   return (
     <div className="p-4 sm:p-6 space-y-6 page-enter">
       <TopBar
-        title={`${greeting()}, ${user?.full_name ?? user?.username ?? "User"} 👋`}
+        title={`${greeting()}, ${user?.full_name ?? user?.username ?? "User"}`}
         subtitle="Real-time agent performance and task metrics"
       />
 
