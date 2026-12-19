@@ -100,7 +100,7 @@ export function TopBar({ title, subtitle }: TopBarProps) {
               placeholder="Quick search..."
               className="bg-transparent text-sm text-[var(--text-primary)] placeholder-[var(--text-tertiary)] outline-none w-36"
             />
-            <kbd className="text-[10px] text-[var(--text-tertiary)] bg-[var(--border-default)] px-1.5 py-0.5 rounded font-mono flex-shrink-0">⌘K</kbd>
+            <kbd className="text-[10px] text-[var(--text-tertiary)] bg-[var(--border-default)] px-1.5 py-0.5 rounded font-mono flex-shrink-0">Ctrl+K</kbd>
           </div>
         </div>
 
